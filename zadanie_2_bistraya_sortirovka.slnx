@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="zadanie_2_bistraya_sortirovka/zadanie_2_bistraya_sortirovka.vcxproj" />
+</Solution>
